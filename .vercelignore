@@ -4,5 +4,7 @@ files/
 .claude/
 .shipstudio/
 .mcp.json
-scripts/
+# Keep the ignore-build script: Vercel applies this list before ignoreCommand runs.
+scripts/*
+!scripts/vercel-ignore-build.sh
 CLAUDE.md

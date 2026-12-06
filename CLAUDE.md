@@ -1,5 +1,19 @@
 # Ship Studio Project
 
+## Embedy working rules
+
+@/home/box/repos/embedy-os-playbook/playbook/CLAUDE.md
+
+(On a Mac, point this at your local embedy-os playbook worktree; see the playbook README. If the import is missing, the essentials below still apply.)
+
+- Work on a feature branch. Never push or merge to `main`; never force-push.
+- Batch commits and push once per review round, not after every tweak (each push can start a paid Vercel build).
+- One Claude Code session at a time.
+- Never change Vercel, Sanity, Convex, Supabase or DNS settings without Ed's OK.
+- Vercel builds only `main`, branches with an open PR, and `preview` / `staging` (including `preview/*` and `staging/*`); see `ignoreCommand` in `vercel.json`. Commits that only change `docs/`, `playbook/`, or `CLAUDE.md` are skipped. Name a branch `preview/...` if you need a link before opening a PR.
+
+---
+
 This is a Next.js 14+ project with Tailwind CSS. You're helping a **non-developer** build a website. Keep explanations simple and jargon-free.
 
 ---
